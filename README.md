@@ -1,5 +1,5 @@
 # YOLO_Gun_Knife
-YOLO_Gun_Knife is a Object Detection AI model built on Ultralytics YOLOv12 with its "best.pt" results file saved as "yolo12_gun_knife.pt" , that it integrates with telegram bot to send out alert to Telegram chatbox.
+YOLO_Gun_Knife is a Object Detection AI model that detects guns and knives objects, built on Ultralytics YOLOv12 with its "best.pt" results file saved as "yolo12_gun_knife.pt". It integrated Telegram bot to send out alert to designated Telegram chatbox.
 
 **IDEs & Software to Download (Code Editors / IDEs (Pick One))**
 - Visual Studio Code (recommended for local Python + OpenCV debugging) + Python & Pylance extensions
