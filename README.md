@@ -24,7 +24,7 @@ YOLO_Gun_Knife is a Object Detection AI model that detects guns and knives objec
 - Open the URL below in your browser (replace <YOUR_BOT_TOKEN>):
 https://api.telegram.org/bot](https://api.telegram.org/bot)<YOUR_BOT_TOKEN>/getUpdates
 
-3. Look for "chat":{"id": ...} in the JSON response:
+3. Look for "chat":{"id": ...} in the JSON response to obtain chatID:
 - Private chat / user: a positive integer (e.g., 987654321)
 - Group or supergroup: a negative integer (e.g., -1001234567890)
   
