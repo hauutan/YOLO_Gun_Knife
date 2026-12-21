@@ -33,7 +33,7 @@ https://api.telegram.org/bot](https://api.telegram.org/bot)<YOUR_BOT_TOKEN>/getU
 **Where to Insert the .mp4 File & Run Inference**
 - Look for the line below in "Video file detection" section in GunKnife_Testing_TelegramAlerts.ipynb :
 video_path = "gunshoot.mp4"
-- Replace "gunshoot.mp4" with any .mp4 file on your local machine as "gunshoot.mp4" is my own file
+- Replace "gunshoot.mp4" with any .mp4 file's path on your local machine as "gunshoot.mp4" is my own file
 
 **to set environment variable before every run to keep the telegram token and chatID secured and must use the same cmd window to run "GunKnife_Testing_TelegramAlerts.ipynb":**
 - set GUNKNIFE_TELEGRAM_BOT_TOKEN=(telegram_API_token here)
